@@ -1,0 +1,13 @@
+====== MONTHLY RENT SUMMARY ======
+House Rent: Rs. 20000.00
+Electricity: Rs. 1000.00
+Water: Rs. 1500.00
+Internet: Rs. 250.00
+Other Expenses: Rs. 3000.00
+----------------------------------
+Total Expenses: Rs. 25750.00
+Number of Members: 2
+
+====== INDIVIDUAL PAYMENTS ======
+Sindhu: Rs. 12875.00
+Sanju: Rs. 12875.00
